@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Deepshikha/.vscode/Dynamic_pricing/mlruns/0/ca6360e3686b44d9b786e2ee3f34cb8e/artifacts
+end_time: 1777912007165
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: ca6360e3686b44d9b786e2ee3f34cb8e
+run_name: resilient-doe-868
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777912007052
+status: 3
+tags: []
+user_id: Deepshikha

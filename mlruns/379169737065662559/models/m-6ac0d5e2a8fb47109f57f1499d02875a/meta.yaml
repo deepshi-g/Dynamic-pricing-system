@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Deepshikha/.vscode/Dynamic_pricing/mlruns/379169737065662559/models/m-6ac0d5e2a8fb47109f57f1499d02875a/artifacts
+creation_timestamp: 1776602103047
+experiment_id: '379169737065662559'
+last_updated_timestamp: 1776602113896
+model_id: m-6ac0d5e2a8fb47109f57f1499d02875a
+model_type: null
+name: model
+source_run_id: 81c4b9cbfa4f43518f0b72a8a6a4cac6
+status: 2
+status_message: null

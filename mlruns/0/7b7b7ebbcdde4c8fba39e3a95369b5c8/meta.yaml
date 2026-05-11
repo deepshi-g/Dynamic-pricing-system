@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Deepshikha/.vscode/Dynamic_pricing/mlruns/0/7b7b7ebbcdde4c8fba39e3a95369b5c8/artifacts
+end_time: 1777911209784
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 7b7b7ebbcdde4c8fba39e3a95369b5c8
+run_name: learned-boar-419
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777911209672
+status: 3
+tags: []
+user_id: Deepshikha

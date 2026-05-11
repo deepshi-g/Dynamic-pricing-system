@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Deepshikha/.vscode/Dynamic_pricing/mlruns/0/48fdcf81450741d4bd9ddd6902d5cd8d/artifacts
+end_time: 1777912510358
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 48fdcf81450741d4bd9ddd6902d5cd8d
+run_name: learned-deer-128
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777912510281
+status: 3
+tags: []
+user_id: Deepshikha

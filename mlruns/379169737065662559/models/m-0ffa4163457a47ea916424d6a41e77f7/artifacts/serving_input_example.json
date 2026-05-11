@@ -1,0 +1,30 @@
+{
+  "dataframe_split": {
+    "columns": [
+      "day",
+      "hour",
+      "day_of_week",
+      "is_event",
+      "num_requests",
+      "num_drivers",
+      "zone_type_city_center",
+      "zone_type_remote",
+      "zone_type_residential",
+      "weather_rain"
+    ],
+    "data": [
+      [
+        74,
+        0,
+        4,
+        0,
+        81,
+        43,
+        true,
+        false,
+        false,
+        false
+      ]
+    ]
+  }
+}

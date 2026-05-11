@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Deepshikha/.vscode/Dynamic_pricing/mlruns/379169737065662559/4772b68b45944771a7d0498419847748/artifacts
+end_time: 1776602102620
+entry_point_name: ''
+experiment_id: '379169737065662559'
+lifecycle_stage: active
+run_id: 4772b68b45944771a7d0498419847748
+run_name: RandomForest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776602089221
+status: 3
+tags: []
+user_id: Deepshikha

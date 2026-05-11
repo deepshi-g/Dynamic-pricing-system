@@ -1,0 +1,41 @@
+artifact_path: file:///C:/Users/Deepshikha/.vscode/Dynamic_pricing/mlruns/379169737065662559/models/m-0288a408f0ea4dcf8a7b50d4b918e0f7/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.0
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.11.1
+model_id: m-0288a408f0ea4dcf8a7b50d4b918e0f7
+model_size_bytes: 5195532
+model_uuid: m-0288a408f0ea4dcf8a7b50d4b918e0f7
+prompts: null
+run_id: 1c90f65b458f4222bd90325c7584bb93
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "day", "required": true}, {"type": "long", "name":
+    "hour", "required": true}, {"type": "long", "name": "day_of_week", "required":
+    true}, {"type": "long", "name": "is_event", "required": true}, {"type": "long",
+    "name": "num_requests", "required": true}, {"type": "long", "name": "num_drivers",
+    "required": true}, {"type": "boolean", "name": "zone_type_city_center", "required":
+    true}, {"type": "boolean", "name": "zone_type_remote", "required": true}, {"type":
+    "boolean", "name": "zone_type_residential", "required": true}, {"type": "boolean",
+    "name": "weather_rain", "required": true}]'
+  outputs: '[{"type": "double", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-05-04 17:18:53.470743'

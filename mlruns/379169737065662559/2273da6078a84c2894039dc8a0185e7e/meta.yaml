@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Deepshikha/.vscode/Dynamic_pricing/mlruns/379169737065662559/2273da6078a84c2894039dc8a0185e7e/artifacts
+end_time: 1776601652589
+entry_point_name: ''
+experiment_id: '379169737065662559'
+lifecycle_stage: active
+run_id: 2273da6078a84c2894039dc8a0185e7e
+run_name: XGBoost
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776601642829
+status: 3
+tags: []
+user_id: Deepshikha

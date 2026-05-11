@@ -1,0 +1,23 @@
+artifact_path: file:///C:/Users/Deepshikha/.vscode/Dynamic_pricing/mlruns/379169737065662559/models/m-6ac0d5e2a8fb47109f57f1499d02875a/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.0
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.11.1
+model_id: m-6ac0d5e2a8fb47109f57f1499d02875a
+model_size_bytes: 120116
+model_uuid: m-6ac0d5e2a8fb47109f57f1499d02875a
+prompts: null
+run_id: 81c4b9cbfa4f43518f0b72a8a6a4cac6
+utc_time_created: '2026-04-19 12:35:03.219983'

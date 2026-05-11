@@ -1,0 +1,16 @@
+creation_timestamp: 1776602113943
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1776602113943
+model_id: m-6ac0d5e2a8fb47109f57f1499d02875a
+name: dynamic_pricing_model
+run_id: 81c4b9cbfa4f43518f0b72a8a6a4cac6
+run_link: null
+source: models:/m-6ac0d5e2a8fb47109f57f1499d02875a
+status: READY
+status_message: null
+storage_location: file:///C:/Users/Deepshikha/.vscode/Dynamic_pricing/mlruns/379169737065662559/models/m-6ac0d5e2a8fb47109f57f1499d02875a/artifacts
+user_id: null
+version: 2
+workspace: default
